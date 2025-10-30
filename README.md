@@ -1,5 +1,12 @@
 
 ## ⚠️ Lưu ý: Mọi thông tin trong bài báo cáo chỉ mang tính tham khảo, cần được kiểm chứng.
+
+---
+## 🔗 Tài nguyên liên quan dự án
+
+* **📽️ Slide thuyết trình (Canva):**
+    * [Nhấn vào đây để xem slides](https://www.canva.com/design/DAGfy2WmHjY/VQ-3pVEZm3-7ZPfPIO2Vpw/view) 
+    
 ---
 
 # 🚀 Nghiên cứu Wren AI: Tương lai của Trí tuệ Kinh doanh (GenBI)
